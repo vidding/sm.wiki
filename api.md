@@ -915,6 +915,7 @@ HOST: https://api.smartgates.net
         {
             "success": true
         }
+
 ## 角色下关注的设备 [/apps/{app_id}/roles/{role_name}/attdevs/{dev_id}]
 
 + Parameters
@@ -925,3 +926,31 @@ HOST: https://api.smartgates.net
 ### 删除设备 [DELETE]
 
 + Response 204
+
+# Group 其他
+
+## 单一设备集合 [/singledevs]
+
+### 添加单一设备 [POST]
+
++ Request (application/json)
+
+        {
+            "devtype": "",
+            "devname": "",
+            "devid": {}
+        }
+
++ Response 200 (application/json)
+
+        {
+            "success": true
+        }
+
+## 删除单一设备 [/singledevs/{dev_id}]
+
++ Parameters
+    + dev_id (string) - 设备ID
+
++ Response 204
+
